@@ -1,0 +1,1 @@
+![quantity_pieces_required](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_05_quantity_pieces_required.jpg)
