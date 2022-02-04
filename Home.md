@@ -17,34 +17,34 @@
 ![shrinking_left](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_06_shrinking_left.jpg)
 [shrinking_left](scene-shrinking_left)
 
-![required_swipes_for_stars](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_07_required_swipes_for_stars.jpg)
-[required_swipes_for_stars](scene-required_swipes_for_stars)
+![required swipes for stars](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_07_required_swipes_for_stars.jpg)
+[required swipes for stars](scene-required_swipes_for_stars)
 
-![shrink_required_swipe](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_08_shrink_required_swipe.jpg)
-[shrink_required_swipe](scene-shrink_required_swipe)
+![shrink required swipe](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_08_shrink_required_swipe.jpg)
+[shrink required swipe](scene-shrink_required_swipe)
 
 ![level_play_started](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_09_level_play_started.jpg)
-[level_play_started](scene-level_play_started)
+[level play started](scene-level_play_started)
 
 ![dropping_pieces](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_10_dropping_pieces.jpg)
-[dropping_pieces](scene-dropping_pieces)
+[dropping pieces](scene-dropping_pieces)
 
 ![begin_swipe](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_11_begin_swipe.jpg)
-[begin_swipe](scene-begin_swipe)
+[begin swipe](scene-begin_swipe)
 
 ![continue_swipe](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_12_continue_swipe.jpg)
-[continue_swipe](scene-continue_swipe)
+[continue swipe](scene-continue_swipe)
 
 ![finished_correct_swipe](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_13_finished_correct_swipe.jpg)
-[finished_correct_swipe](scene-finished_correct_swipe)
+[finished correct swipe](scene-finished_correct_swipe)
 
 ![calculate_score](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_14_calculate_score.jpg)
-[calculate_score](scene-calculate_score)
+[calculate score](scene-calculate_score)
 
 ![level_clear_screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_16_level_clear_screen.jpg)
-[level_clear_screen](scene-level_clear_screen)
+[level clear screen](scene-level_clear_screen)
 
 ![swipe_unneeded_shape](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_17_swipe_unneeded_shape.jpg)
-[swipe_unneeded_shape](scene-swipe_unneeded_shape)
+[swipe unneeded shape](scene-swipe_unneeded_shape)
 
 
