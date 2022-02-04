@@ -8,16 +8,6 @@
 ![World Select Screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_03_world_select_screen.jpg)
 [Select which World to play](scene-world_select)
 
-
-![intro sequence of images](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_01_intro_sequence_of_images.jpg)
-[intro sequence of images](scene-intro_sequence_of_images)
-
-![paw select](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_02_paw_select.jpg)
-[paw select](scene-paw_select)
-
-![world select screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_03_world_select_screen.jpg)
-[world select screen](scene-world_select_screen)
-
 ![level_select_screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_04_level_select_screen.jpg)
 [level_select_screen](scene-level_select_screen)
 
@@ -50,9 +40,6 @@
 
 ![calculate_score](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_14_calculate_score.jpg)
 [calculate_score](scene-calculate_score)
-
-![zero_in_top_left_appeard_after_score_finished_counting](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_15_zero_in_top_left_appeard_after_score_finished_counting.jpg)
-[zero_in_top_left_appeard_after_score_finished_counting](scene-zero_in_top_left_appeard_after_score_finished_counting)
 
 ![level_clear_screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_16_level_clear_screen.jpg)
 [level_clear_screen](scene-level_clear_screen)
