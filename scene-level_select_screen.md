@@ -1,2 +1,15 @@
 
 ![level_select_screen](https://b.robnugen.com/games/connect_and_swipe/github_wiki/2022_feb_04_conswi_screenshots/thumbs/2022_feb_04_04_level_select_screen.jpg)
+
+Each button is implemented with
+
+    res://LevelSelect/LevelSelectButton.gd
+
+Two images are used for each number.    The version below, used until 3 February 2022 used the same 12 numbers for all different worlds.  They look bad so D is redoing the numbers, 12 per animal.
+
+`func set_level(level):`
+    `# we do not need to remember the level because`
+    `# LevelSelectScene links the button press to the respective level select`
+    `var path_to_num = String("res://images/levelselect/numbers/" + String(level).pad_zeros(2) + ".png")`
+    `$level_number.set_texture(load(path_to_num))`
+
